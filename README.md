@@ -2,11 +2,17 @@
 
 A C++ console-based cybersecurity tool for checking password strength, generating strong passwords, and detecting suspicious files.
 
-## 👨‍💻 Author
-**Syed Alamdar Ali Kazmi**
+## 👨‍💻 Authors (Group Members)
+
+**1. Syed Alamdar Ali Kazmi**
 Enrollment: 01-135262-047
+
+**2. Abdul Rafay Abbasi**
+Enrollment: 01-135263-095
+
 Program: BS IT
 Course: Computer Programming (CP)
+Project: CyberGuard
 
 ## ✨ Features
 1. Password Strength Checker - Checks length, uppercase, lowercase, digits, special characters
