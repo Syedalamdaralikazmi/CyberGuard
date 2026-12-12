@@ -8,7 +8,7 @@ A C++ console-based cybersecurity tool for checking password strength, generatin
 Enrollment: 01-135262-047
 
 **2. Abdul Rafay Abbasi**
-Enrollment: 01-135263-095
+Enrollment: 01-135262-095
 
 Program: BS IT
 Course: Computer Programming (CP)
