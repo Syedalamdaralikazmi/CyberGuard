@@ -2,7 +2,7 @@
 
 A C++ GUI based cybersecurity tool for checking password strength, generating strong passwords, and detecting suspicious files.
 
-![CyberGuard GUI](gui.png)
+![CyberGuard GUI](GUI.png)
 
 ## 👥 Authors (Group Members)
 
